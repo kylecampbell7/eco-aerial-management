@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Eco-Aerial Management | ROV Underwater Inspection Services</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #0f1720;
+    color: #e5e7eb;
+    line-height: 1.6;
+}
+header {
+    padding: 90px 20px;
+    text-align: center;
+    background: linear-gradient(180deg, #0f1720, #020617);
+}
+header h1 {
+    font-size: 2.6rem;
+}
+header p {
+    max-width: 720px;
+    margin: 20px auto 35px;
+    color: #cbd5e1;
+}
+.button {
+    padding: 14px 30px;
+    background: #0ea5e9;
+    color: #020617;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+section {
+    padding: 70px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+h2 {
+    margin-bottom: 20px;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+.card {
+    background: #020617;
+    padding: 22px;
+    border-left: 4px solid #0ea5e9;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 14px;
+    border-bottom: 1px solid #1e293b;
+}
+th {
+    text-align: left;
+    color: #38bdf8;
+}
+form {
+    display: grid;
+    gap: 15px;
+    max-width: 600px;
+}
+input, textarea, select {
+    padding: 12px;
+    background: #020617;
+    border: 1px solid #1e293b;
+    color: #e5e7eb;
+}
+button {
+    padding: 14px;
+    background: #0ea5e9;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+footer {
+    text-align: center;
+    padding: 35px;
+    background: #020617;
+    color: #94a3b8;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Underwater Inspections Without Diver Risk</h1>
+    <p>Eco-Aerial Management provides professional ROV-based underwater inspection services that reduce operational risk, minimize downtime, and lower inspection costs.</p>
+    <a href="#contact" class="button">Request Inspection</a>
+</header>
+
+<section>
+    <h2>ROV Inspection Services</h2>
+    <p>We deliver safe, efficient underwater inspections using remotely operated vehicles, allowing critical assets to be inspected without exposing personnel to hazardous environments.</p>
+</section>
+
+<section>
+    <h2>Inspection Services</h2>
+    <div class="grid">
+        <div class="card">Underwater Structural Inspections</div>
+        <div class="card">Hull & Vessel Inspections</div>
+        <div class="card">Intake & Outfall Inspections</div>
+        <div class="card">Pipeline & Cable Surveys</div>
+        <div class="card">Confined Space Inspections</div>
+        <div class="card">Emergency & Rapid Response</div>
+    </div>
+</section>
+
+<section>
+    <h2>ROV vs Diver Inspection</h2>
+    <table>
+        <tr>
+            <th>ROV Inspection</th>
+            <th>Diver Inspection</th>
+        </tr>
+        <tr>
+            <td>No personnel risk</td>
+            <td>High safety exposure</td>
+        </tr>
+        <tr>
+            <td>Minimal downtime</td>
+            <td>Operational shutdowns</td>
+        </tr>
+        <tr>
+            <td>Lower total cost</td>
+            <td>Higher labor & insurance costs</td>
+        </tr>
+        <tr>
+            <td>High-quality video documentation</td>
+            <td>Limited reporting</td>
+        </tr>
+        <tr>
+            <td>Confined & hazardous access</td>
+            <td>Access limitations</td>
+        </tr>
+    </table>
+</section>
+
+<section>
+    <h2>Industries Served</h2>
+    <p>Marine & Shipping • Ports & Harbors • Infrastructure & Utilities • Energy & Renewables • Engineering & Construction • Insurance & Risk Assessment</p>
+</section>
+
+<section id="contact">
+    <h2>Request an Inspection</h2>
+    <form name="inspection-request" method="POST" data-netlify="true">
+        <input type="hidden" name="form-name" value="inspection-request">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="text" name="company" placeholder="Company">
+        <input type="email" name="email" placeholder="Email" required>
+        <select name="inspection">
+            <option>Type of Inspection</option>
+            <option>Structural</option>
+            <option>Vessel / Hull</option>
+            <option>Pipeline / Intake</option>
+            <option>Confined Space</option>
+            <option>Emergency</option>
+        </select>
+        <input type="text" name="timeline" placeholder="Desired Timeline">
+        <textarea name="message" rows="5" placeholder="Project details"></textarea>
+        <button type="submit">Submit Request</button>
+    </form>
+</section>
+
+<footer>
+    © 2026 Eco-Aerial Management
+</footer>
+
+</body>
+</html
